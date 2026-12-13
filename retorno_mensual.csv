@@ -1,0 +1,337 @@
+escenario,politica,mes,retorno_acumulado
+Favorable,Pago mínimo,1,-0.8799332580525455
+Favorable,Pago mínimo,2,-1.8249558115457678
+Favorable,Pago mínimo,3,-2.7427388093297465
+Favorable,Pago mínimo,4,-3.6263764059603827
+Favorable,Pago mínimo,5,-4.469925021123897
+Favorable,Pago mínimo,6,-5.286671970510771
+Favorable,Pago mínimo,7,-6.0666547634534
+Favorable,Pago mínimo,8,-6.835968299725953
+Favorable,Pago mínimo,9,-7.597827102313687
+Favorable,Pago mínimo,10,-8.34245369047199
+Favorable,Pago mínimo,11,-9.082341292720935
+Favorable,Pago mínimo,12,-27.364574705582285
+Moderado,Pago mínimo,1,-0.9903073266982164
+Moderado,Pago mínimo,2,-2.1472375898261205
+Moderado,Pago mínimo,3,-3.2823185013844514
+Moderado,Pago mínimo,4,-4.453434364558652
+Moderado,Pago mínimo,5,-5.5857349989839795
+Moderado,Pago mínimo,6,-6.730379230362737
+Moderado,Pago mínimo,7,-7.781199101593833
+Moderado,Pago mínimo,8,-8.858892615934579
+Moderado,Pago mínimo,9,-9.971413436262317
+Moderado,Pago mínimo,10,-11.016654585737367
+Moderado,Pago mínimo,11,-12.086047680631058
+Moderado,Pago mínimo,12,-31.76797212954474
+Complicado,Pago mínimo,1,-1.156791504785958
+Complicado,Pago mínimo,2,-2.758319649649889
+Complicado,Pago mínimo,3,-4.5181013919368365
+Complicado,Pago mínimo,4,-6.575494541205274
+Complicado,Pago mínimo,5,-8.726236316922726
+Complicado,Pago mínimo,6,-11.201891682559259
+Complicado,Pago mínimo,7,-13.633337897195013
+Complicado,Pago mínimo,8,-16.28210463108916
+Complicado,Pago mínimo,9,-19.162588289701862
+Complicado,Pago mínimo,10,-22.057066946207044
+Complicado,Pago mínimo,11,-25.051132603235917
+Complicado,Pago mínimo,12,-51.83731349274312
+Crítico,Pago mínimo,1,-1.3920333586865707
+Crítico,Pago mínimo,2,-3.845231606838653
+Crítico,Pago mínimo,3,-7.147103044908958
+Crítico,Pago mínimo,4,-11.386012482889807
+Crítico,Pago mínimo,5,-16.13181037345898
+Crítico,Pago mínimo,6,-21.742977548987213
+Crítico,Pago mínimo,7,-27.40427813194463
+Crítico,Pago mínimo,8,-33.47554891881726
+Crítico,Pago mínimo,9,-40.0244604454498
+Crítico,Pago mínimo,10,-46.77044786941463
+Crítico,Pago mínimo,11,-53.79198000455195
+Crítico,Pago mínimo,12,-96.42869378800027
+Favorable,Pago intermedio,1,-1.4657388180303976
+Favorable,Pago intermedio,2,-3.1833851254725407
+Favorable,Pago intermedio,3,-4.762279409619319
+Favorable,Pago intermedio,4,-6.401879398138281
+Favorable,Pago intermedio,5,-7.878080998082888
+Favorable,Pago intermedio,6,-9.39986924840032
+Favorable,Pago intermedio,7,-10.57424707534716
+Favorable,Pago intermedio,8,-11.610935893425738
+Favorable,Pago intermedio,9,-12.490201729705571
+Favorable,Pago intermedio,10,-13.100124897989872
+Favorable,Pago intermedio,11,-13.60780868601456
+Favorable,Pago intermedio,12,-15.311381537254869
+Moderado,Pago intermedio,1,-1.6202243189892385
+Moderado,Pago intermedio,2,-3.690592307203075
+Moderado,Pago intermedio,3,-5.7382831377041414
+Moderado,Pago intermedio,4,-7.97972673054561
+Moderado,Pago intermedio,5,-10.102563080848638
+Moderado,Pago intermedio,6,-12.412604534580126
+Moderado,Pago intermedio,7,-14.471279411243055
+Moderado,Pago intermedio,8,-16.54062780467641
+Moderado,Pago intermedio,9,-18.677402708245122
+Moderado,Pago intermedio,10,-20.534498089160767
+Moderado,Pago intermedio,11,-22.30025945225324
+Moderado,Pago intermedio,12,-31.607429122757335
+Complicado,Pago intermedio,1,-1.793304685761434
+Complicado,Pago intermedio,2,-4.394159777009102
+Complicado,Pago intermedio,3,-7.32416462025481
+Complicado,Pago intermedio,4,-10.721210238285709
+Complicado,Pago intermedio,5,-14.08334518733811
+Complicado,Pago intermedio,6,-17.802068547869226
+Complicado,Pago intermedio,7,-21.281875729027618
+Complicado,Pago intermedio,8,-24.958878116876093
+Complicado,Pago intermedio,9,-28.813890335358625
+Complicado,Pago intermedio,10,-32.597739802067885
+Complicado,Pago intermedio,11,-36.40665751228795
+Complicado,Pago intermedio,12,-60.560134120937036
+Crítico,Pago intermedio,1,-1.984054728673381
+Crítico,Pago intermedio,2,-5.597464680782761
+Crítico,Pago intermedio,3,-10.388467772572708
+Crítico,Pago intermedio,4,-15.950899920187004
+Crítico,Pago intermedio,5,-21.568078741742323
+Crítico,Pago intermedio,6,-27.866216718514604
+Crítico,Pago intermedio,7,-33.94154412815896
+Crítico,Pago intermedio,8,-40.436471013209946
+Crítico,Pago intermedio,9,-47.258324868018406
+Crítico,Pago intermedio,10,-54.22555906479162
+Crítico,Pago intermedio,11,-61.43641854359649
+Crítico,Pago intermedio,12,-103.65420712930782
+Favorable,Pago agresivo,1,-2.8408328974584647
+Favorable,Pago agresivo,2,-5.566775972752958
+Favorable,Pago agresivo,3,-7.977566027574062
+Favorable,Pago agresivo,4,-10.487075548865674
+Favorable,Pago agresivo,5,-12.708485646554982
+Favorable,Pago agresivo,6,-14.867255527362694
+Favorable,Pago agresivo,7,-16.447964232245084
+Favorable,Pago agresivo,8,-17.794764027918458
+Favorable,Pago agresivo,9,-18.918166827455785
+Favorable,Pago agresivo,10,-19.63631043851719
+Favorable,Pago agresivo,11,-20.270369369394416
+Favorable,Pago agresivo,12,-21.691137061957047
+Moderado,Pago agresivo,1,-2.8408328974584647
+Moderado,Pago agresivo,2,-5.931252866120123
+Moderado,Pago agresivo,3,-8.752309918447093
+Moderado,Pago agresivo,4,-11.710290881218882
+Moderado,Pago agresivo,5,-14.490666869910235
+Moderado,Pago agresivo,6,-17.494813821918388
+Moderado,Pago agresivo,7,-20.09178067043756
+Moderado,Pago agresivo,8,-22.733177296537345
+Moderado,Pago agresivo,9,-25.43568260920771
+Moderado,Pago agresivo,10,-27.74700989805189
+Moderado,Pago agresivo,11,-29.901499205483354
+Moderado,Pago agresivo,12,-38.50807044138594
+Complicado,Pago agresivo,1,-2.8408328974584647
+Complicado,Pago agresivo,2,-6.82755523037874
+Complicado,Pago agresivo,3,-10.603989353325746
+Complicado,Pago agresivo,4,-14.59577371206039
+Complicado,Pago agresivo,5,-18.44289875428884
+Complicado,Pago agresivo,6,-22.698873028942103
+Complicado,Pago agresivo,7,-26.584369761835244
+Complicado,Pago agresivo,8,-30.745732039895415
+Complicado,Pago agresivo,9,-35.05651676351589
+Complicado,Pago agresivo,10,-39.25471347208724
+Complicado,Pago agresivo,11,-43.47992397618977
+Complicado,Pago agresivo,12,-67.3074089019619
+Crítico,Pago agresivo,1,-2.8432933034551353
+Crítico,Pago agresivo,2,-8.477561211070258
+Crítico,Pago agresivo,3,-14.049103683951293
+Crítico,Pago agresivo,4,-19.922274762421562
+Crítico,Pago agresivo,5,-25.782911106253643
+Crítico,Pago agresivo,6,-32.30995033393813
+Crítico,Pago agresivo,7,-38.567504235848276
+Crítico,Pago agresivo,8,-45.243545128625335
+Crítico,Pago agresivo,9,-52.22183172302852
+Crítico,Pago agresivo,10,-59.324126750898245
+Crítico,Pago agresivo,11,-66.67206589839718
+Crítico,Pago agresivo,12,-108.77715854132906
+Favorable,Reserva fija 5000,1,-0.9606745224169422
+Favorable,Reserva fija 5000,2,-2.0048826472326624
+Favorable,Reserva fija 5000,3,-2.9733025904777786
+Favorable,Reserva fija 5000,4,-3.884806537917934
+Favorable,Reserva fija 5000,5,-4.683618128007793
+Favorable,Reserva fija 5000,6,-5.411386323078587
+Favorable,Reserva fija 5000,7,-6.02067253213815
+Favorable,Reserva fija 5000,8,-6.55966236947167
+Favorable,Reserva fija 5000,9,-7.078245668134754
+Favorable,Reserva fija 5000,10,-7.474658896561609
+Favorable,Reserva fija 5000,11,-7.7911881652527955
+Favorable,Reserva fija 5000,12,-10.5444368543504
+Moderado,Reserva fija 5000,1,-1.0365431492998813
+Moderado,Reserva fija 5000,2,-2.2887655277521755
+Moderado,Reserva fija 5000,3,-3.513825220473905
+Moderado,Reserva fija 5000,4,-4.780633772636711
+Moderado,Reserva fija 5000,5,-6.022088146931236
+Moderado,Reserva fija 5000,6,-7.290155131900534
+Moderado,Reserva fija 5000,7,-8.437175244305774
+Moderado,Reserva fija 5000,8,-9.594184712892686
+Moderado,Reserva fija 5000,9,-10.852362451008087
+Moderado,Reserva fija 5000,10,-11.976562366325158
+Moderado,Reserva fija 5000,11,-13.045161284494652
+Moderado,Reserva fija 5000,12,-25.28476265972343
+Complicado,Reserva fija 5000,1,-1.1747022063011148
+Complicado,Reserva fija 5000,2,-2.8407233860294574
+Complicado,Reserva fija 5000,3,-4.666575044819682
+Complicado,Reserva fija 5000,4,-6.811968518749232
+Complicado,Reserva fija 5000,5,-9.075151470090578
+Complicado,Reserva fija 5000,6,-11.696028271856234
+Complicado,Reserva fija 5000,7,-14.249208935858103
+Complicado,Reserva fija 5000,8,-17.008651743872626
+Complicado,Reserva fija 5000,9,-20.01217526897321
+Complicado,Reserva fija 5000,10,-22.999320023985863
+Complicado,Reserva fija 5000,11,-26.083377757028664
+Complicado,Reserva fija 5000,12,-51.81684145940411
+Crítico,Reserva fija 5000,1,-1.3989060280217414
+Crítico,Reserva fija 5000,2,-3.8689624152073026
+Crítico,Reserva fija 5000,3,-7.191936318436271
+Crítico,Reserva fija 5000,4,-11.476914693246274
+Crítico,Reserva fija 5000,5,-16.253523221204897
+Crítico,Reserva fija 5000,6,-21.896242183024647
+Crítico,Reserva fija 5000,7,-27.579179935046056
+Crítico,Reserva fija 5000,8,-33.68975655123937
+Crítico,Reserva fija 5000,9,-40.255632683043
+Crítico,Reserva fija 5000,10,-47.017103094659056
+Crítico,Reserva fija 5000,11,-54.04656320439023
+Crítico,Reserva fija 5000,12,-96.65265767416247
+Favorable,Reserva ajustada,1,-0.8936800428832197
+Favorable,Reserva ajustada,2,-1.8650596651687175
+Favorable,Reserva ajustada,3,-2.7724812804613954
+Favorable,Reserva ajustada,4,-3.640997154630028
+Favorable,Reserva ajustada,5,-4.389457192987782
+Favorable,Reserva ajustada,6,-5.06244895234563
+Favorable,Reserva ajustada,7,-5.618072343885595
+Favorable,Reserva ajustada,8,-6.118556631651498
+Favorable,Reserva ajustada,9,-6.590591927167837
+Favorable,Reserva ajustada,10,-6.968077890873909
+Favorable,Reserva ajustada,11,-7.283328718208861
+Favorable,Reserva ajustada,12,-10.551061054478842
+Moderado,Reserva ajustada,1,-0.9947077025403398
+Moderado,Reserva ajustada,2,-2.1771278239773597
+Moderado,Reserva ajustada,3,-3.341473101789874
+Moderado,Reserva ajustada,4,-4.527028904015244
+Moderado,Reserva ajustada,5,-5.686617264725336
+Moderado,Reserva ajustada,6,-6.852302616611862
+Moderado,Reserva ajustada,7,-7.916317971747364
+Moderado,Reserva ajustada,8,-8.996821204992317
+Moderado,Reserva ajustada,9,-10.162542273508551
+Moderado,Reserva ajustada,10,-11.209288344141786
+Moderado,Reserva ajustada,11,-12.244779145306381
+Moderado,Reserva ajustada,12,-25.352060017928498
+Complicado,Reserva ajustada,1,-1.1582577617750192
+Complicado,Reserva ajustada,2,-2.7690279484382456
+Complicado,Reserva ajustada,3,-4.543990587029208
+Complicado,Reserva ajustada,4,-6.6161377760870534
+Complicado,Reserva ajustada,5,-8.793011262585491
+Complicado,Reserva ajustada,6,-11.325853611402229
+Complicado,Reserva ajustada,7,-13.803877153497677
+Complicado,Reserva ajustada,8,-16.498101890895853
+Complicado,Reserva ajustada,9,-19.437881425642317
+Complicado,Reserva ajustada,10,-22.3685198484392
+Complicado,Reserva ajustada,11,-25.41613535100653
+Complicado,Reserva ajustada,12,-51.444930370972095
+Crítico,Reserva ajustada,1,-1.3920333586865707
+Crítico,Reserva ajustada,2,-3.8455458994736116
+Crítico,Reserva ajustada,3,-7.153370298105859
+Crítico,Reserva ajustada,4,-11.400408484556461
+Crítico,Reserva ajustada,5,-16.150493890268393
+Crítico,Reserva ajustada,6,-21.768648365328055
+Crítico,Reserva ajustada,7,-27.433290050952856
+Crítico,Reserva ajustada,8,-33.52133324012816
+Crítico,Reserva ajustada,9,-40.07649537200232
+Crítico,Reserva ajustada,10,-46.83056760158287
+Crítico,Reserva ajustada,11,-53.85589005942139
+Crítico,Reserva ajustada,12,-96.48068021627823
+Favorable,Q-Learning,1,-0.9947620427963322
+Favorable,Q-Learning,2,-2.0165569436909285
+Favorable,Q-Learning,3,-2.9543034864054727
+Favorable,Q-Learning,4,-3.915444527084355
+Favorable,Q-Learning,5,-4.757144091511001
+Favorable,Q-Learning,6,-5.584497704589882
+Favorable,Q-Learning,7,-6.311155760073455
+Favorable,Q-Learning,8,-6.981180163521603
+Favorable,Q-Learning,9,-7.608826913385699
+Favorable,Q-Learning,10,-8.191334783890946
+Favorable,Q-Learning,11,-8.765547567203
+Favorable,Q-Learning,12,-11.071409756254477
+Moderado,Q-Learning,1,-0.9980900179883795
+Moderado,Q-Learning,2,-2.1599509006680506
+Moderado,Q-Learning,3,-3.3340706321678795
+Moderado,Q-Learning,4,-4.5408704631747945
+Moderado,Q-Learning,5,-5.719226341105031
+Moderado,Q-Learning,6,-6.980030689149933
+Moderado,Q-Learning,7,-8.277782773765734
+Moderado,Q-Learning,8,-9.608498291900851
+Moderado,Q-Learning,9,-11.047969106269214
+Moderado,Q-Learning,10,-12.38323743973662
+Moderado,Q-Learning,11,-13.752717528074863
+Moderado,Q-Learning,12,-24.99285585561061
+Complicado,Q-Learning,1,-1.180963804630269
+Complicado,Q-Learning,2,-2.828202570756392
+Complicado,Q-Learning,3,-4.655484912034508
+Complicado,Q-Learning,4,-6.825487056973165
+Complicado,Q-Learning,5,-9.134617300466394
+Complicado,Q-Learning,6,-11.892497307013906
+Complicado,Q-Learning,7,-14.529295103742015
+Complicado,Q-Learning,8,-17.476613886213975
+Complicado,Q-Learning,9,-20.740024174862196
+Complicado,Q-Learning,10,-24.035331167287467
+Complicado,Q-Learning,11,-27.451278958348524
+Complicado,Q-Learning,12,-52.73209069125925
+Crítico,Q-Learning,1,-1.393611626208335
+Crítico,Q-Learning,2,-3.8705648081498683
+Crítico,Q-Learning,3,-7.277797832520096
+Crítico,Q-Learning,4,-11.734318469546535
+Crítico,Q-Learning,5,-16.774409946927502
+Crítico,Q-Learning,6,-22.648459788649706
+Crítico,Q-Learning,7,-28.540905251760904
+Crítico,Q-Learning,8,-35.030039214872524
+Crítico,Q-Learning,9,-41.90659147772536
+Crítico,Q-Learning,10,-48.88498042820719
+Crítico,Q-Learning,11,-56.12053689925532
+Crítico,Q-Learning,12,-98.71322313862409
+Favorable,DQN,1,-0.9467992987418726
+Favorable,DQN,2,-1.9862758894308552
+Favorable,DQN,3,-2.953659183786436
+Favorable,DQN,4,-3.8716437359062796
+Favorable,DQN,5,-4.675443703596988
+Favorable,DQN,6,-5.43958461491542
+Favorable,DQN,7,-6.08632256681522
+Favorable,DQN,8,-6.68803925126258
+Favorable,DQN,9,-7.291286292971079
+Favorable,DQN,10,-7.81661541530123
+Favorable,DQN,11,-8.318842736531824
+Favorable,DQN,12,-10.5346677325098
+Moderado,DQN,1,-1.0318831867446712
+Moderado,DQN,2,-2.255537747581314
+Moderado,DQN,3,-3.451625038024061
+Moderado,DQN,4,-4.671639554177911
+Moderado,DQN,5,-5.858625742910079
+Moderado,DQN,6,-7.082446404256539
+Moderado,DQN,7,-8.199022141406683
+Moderado,DQN,8,-9.374520767224165
+Moderado,DQN,9,-10.73364420964131
+Moderado,DQN,10,-12.152629086850608
+Moderado,DQN,11,-13.773158491332941
+Moderado,DQN,12,-24.860778510927897
+Complicado,DQN,1,-1.1570454883818357
+Complicado,DQN,2,-2.7608668761694197
+Complicado,DQN,3,-4.525832471455978
+Complicado,DQN,4,-6.589040953071298
+Complicado,DQN,5,-8.744996840548747
+Complicado,DQN,6,-11.225998744601156
+Complicado,DQN,7,-13.660374297184285
+Complicado,DQN,8,-16.314122030728388
+Complicado,DQN,9,-19.197470026190278
+Complicado,DQN,10,-22.10743302029678
+Complicado,DQN,11,-25.259806118269484
+Complicado,DQN,12,-51.17280082917757
+Crítico,DQN,1,-1.3924279255670118
+Crítico,DQN,2,-3.8488840475772865
+Crítico,DQN,3,-7.158627567202725
+Crítico,DQN,4,-11.402415851279512
+Crítico,DQN,5,-16.150486179049803
+Crítico,DQN,6,-21.762820540533625
+Crítico,DQN,7,-27.424521620560004
+Crítico,DQN,8,-33.49595887702574
+Crítico,DQN,9,-40.045010259527565
+Crítico,DQN,10,-46.79143608253012
+Crítico,DQN,11,-53.83511303014275
+Crítico,DQN,12,-96.48071820334687
